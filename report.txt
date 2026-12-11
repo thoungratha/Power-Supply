@@ -1,0 +1,271 @@
+Info: Processing symbol 'C1:Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder'.
+Info: Processing symbol 'C2:Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder'.
+Info: Processing symbol 'C3:Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder'.
+Info: Processing symbol 'C9:Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder'.
+Info: Processing symbol 'C4:Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder'.
+Info: Processing symbol 'C10:Capacitor_SMD:CP_Elec_5x5.4'.
+Info: Processing symbol 'C8:Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder'.
+Info: Processing symbol 'C13:Capacitor_SMD:CP_Elec_6.3x7.7'.
+Info: Processing symbol 'C6:Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder'.
+Info: Processing symbol 'D1:Diode_SMD:D_SMC'.
+Info: Total warnings: 0, errors: 0.
+Info: Processing symbol 'C12:Capacitor_SMD:CP_Elec_6.3x7.7'.
+Info: Processing symbol 'C11:Capacitor_SMD:CP_Elec_6.3x5.4'.
+Info: Processing symbol 'J1:Custom_Footprint:JL308-25402G01'.
+Info: Processing symbol 'J2:Connector_PinHeader_2.54mm:PinHeader_2x05_P2.54mm_Vertical'.
+Info: Processing symbol 'J3:Connector_PinHeader_2.54mm:PinHeader_2x05_P2.54mm_Vertical'.
+Info: Processing symbol 'L1:Custom_Footprint:IND-SMD_L7.1-W6.6'.
+Info: Processing symbol 'R1:Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder'.
+Info: Processing symbol 'R2:Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder'.
+Info: Processing symbol 'R3:Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder'.
+Info: Processing symbol 'U1:Package_SO:SOIC-8_3.9x4.9mm_P1.27mm'.
+Info: Processing symbol 'U2:Package_TO_SOT_SMD:SOT-223-3_TabPin2'.
+Connected C1 pin 1 to Net-(U1-SS).
+Add net GND.
+Connected C1 pin 2 to GND.
+Added C2 (footprint 'Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder').
+Changed REF** reference designator to C2.
+Changed C2 value from C_1206_3216Metric_Pad1.33x1.80mm_HandSolder to 1nF.
+Updated C2 symbol association from  to /250cd89c-1868-4d0a-8c5d-b97232e99f78.
+Updated C2 fields.
+Updated C2 sheetname to '/'.
+Updated C2 sheetfile to 'PowerSuply.kicad_sch'.
+Updated C2 footprint filters to 'C_*'.
+Add net Net-(C2-Pad1).
+Connected C2 pin 1 to Net-(C2-Pad1).
+Connected C2 pin 2 to GND.
+Added C3 (footprint 'Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder').
+Changed REF** reference designator to C3.
+Changed C3 value from C_1206_3216Metric_Pad1.33x1.80mm_HandSolder to 10pF.
+Updated C3 symbol association from  to /4c05531d-dcc2-48ff-800c-8bb0e42c663e.
+Updated C3 fields.
+Updated C3 sheetname to '/'.
+Updated C3 sheetfile to 'PowerSuply.kicad_sch'.
+Connected C3 pin 2 to GND.
+Add net Net-(U1-COMP).
+Connected C3 pin 1 to Net-(U1-COMP).
+Added C4 (footprint 'Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder').
+Changed REF** reference designator to C4.
+Changed C4 value from C_1206_3216Metric_Pad1.33x1.80mm_HandSolder to 4.7uF.
+Updated C4 symbol association from  to /e4cfb923-a8e0-462a-b9f8-fd55a339b228.
+Updated C4 fields.
+Updated C4 sheetname to '/'.
+Updated C4 sheetfile to 'PowerSuply.kicad_sch'.
+Updated C4 footprint filters to 'C_*'.
+Connected C4 pin 2 to GND.
+Add net VIN.
+Connected C4 pin 1 to VIN.
+Added C6 (footprint 'Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder').
+Changed REF** reference designator to C6.
+Changed C6 value from C_1206_3216Metric_Pad1.33x1.80mm_HandSolder to 100nF.
+Updated C6 symbol association from  to /0025abf8-db9e-40ad-95e2-31dc8d21cd35.
+Updated C6 fields.
+Updated C6 sheetname to '/'.
+Updated C6 sheetfile to 'PowerSuply.kicad_sch'.
+Updated C6 footprint filters to 'C_*'.
+Add net Net-(D1-K).
+Connected C6 pin 2 to Net-(D1-K).
+Add net Net-(U1-BOOT).
+Connected C6 pin 1 to Net-(U1-BOOT).
+Added C8 (footprint 'Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder').
+Changed REF** reference designator to C8.
+Changed C8 value from C_1206_3216Metric_Pad1.33x1.80mm_HandSolder to 4.7uF.
+Updated C8 symbol association from  to /4bed96d0-1510-4772-aedc-39d5692b68c2.
+Updated C8 fields.
+Updated C8 sheetname to '/'.
+Updated C8 sheetfile to 'PowerSuply.kicad_sch'.
+Updated C8 footprint filters to 'C_*'.
+Connected C8 pin 1 to VIN.
+Connected C8 pin 2 to GND.
+Added C9 (footprint 'Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder').
+Changed REF** reference designator to C9.
+Changed C9 value from C_1206_3216Metric_Pad1.33x1.80mm_HandSolder to 4.7uF.
+Updated C9 symbol association from  to /69dbbdd4-f84b-4ac4-9ac7-e30128d880e8.
+Updated C9 fields.
+Updated C9 sheetname to '/'.
+Updated C9 sheetfile to 'PowerSuply.kicad_sch'.
+Updated C9 footprint filters to 'C_*'.
+Connected C9 pin 1 to VIN.
+Connected C9 pin 2 to GND.
+Added C10 (footprint 'Capacitor_SMD:CP_Elec_5x5.4').
+Changed REF** reference designator to C10.
+Changed C10 value from CP_Elec_5x5.4 to 10uF.
+Updated C10 symbol association from  to /d7d49ef0-48c8-4e90-88ae-685aa7eb11cb.
+Updated C10 fields.
+Updated C10 sheetname to '/'.
+Updated C10 sheetfile to 'PowerSuply.kicad_sch'.
+Updated C10 footprint filters to 'CP_*'.
+Add net 5V.
+Connected C10 pin 1 to 5V.
+Connected C10 pin 2 to GND.
+Added C11 (footprint 'Capacitor_SMD:CP_Elec_6.3x5.4').
+Changed REF** reference designator to C11.
+Changed C11 value from CP_Elec_6.3x5.4 to 22uF.
+Updated C11 symbol association from  to /fccf2ffe-c552-42d5-bc59-e9df969abfa5.
+Updated C11 fields.
+Updated C11 sheetname to '/'.
+Updated C11 sheetfile to 'PowerSuply.kicad_sch'.
+Updated C11 footprint filters to 'CP_*'.
+Add net 3.3V.
+Connected C11 pin 1 to 3.3V.
+Connected C11 pin 2 to GND.
+Added C12 (footprint 'Capacitor_SMD:CP_Elec_6.3x7.7').
+Changed REF** reference designator to C12.
+Changed C12 value from CP_Elec_6.3x7.7 to 47uF.
+Updated C12 symbol association from  to /dfdfca49-8768-4875-92cd-7899669d9f0f.
+Updated C12 fields.
+Updated C12 sheetname to '/'.
+Updated C12 sheetfile to 'PowerSuply.kicad_sch'.
+Updated C12 footprint filters to 'CP_*'.
+Connected C12 pin 2 to GND.
+Connected C12 pin 1 to 5V.
+Added C13 (footprint 'Capacitor_SMD:CP_Elec_6.3x7.7').
+Changed REF** reference designator to C13.
+Changed C13 value from CP_Elec_6.3x7.7 to 47uF.
+Updated C13 symbol association from  to /b9a7621a-e51a-4719-9158-44e8ed78a9e0.
+Updated C13 fields.
+Updated C13 sheetname to '/'.
+Updated C13 sheetfile to 'PowerSuply.kicad_sch'.
+Updated C13 footprint filters to 'CP_*'.
+Connected C13 pin 1 to 5V.
+Connected C13 pin 2 to GND.
+Added D1 (footprint 'Diode_SMD:D_SMC').
+Changed REF** reference designator to D1.
+Changed D1 value from D_SMC to 500mV.
+Updated C3 footprint filters to 'C_*'.
+Updated D1 fields.
+Updated D1 sheetname to '/'.
+Updated D1 sheetfile to 'PowerSuply.kicad_sch'.
+Updated D1 footprint filters to 'TO-???* *_Diode_* *SingleDiode* D_*'.
+Connected D1 pin 1 to Net-(D1-K).
+Connected D1 pin 2 to GND.
+Added C1 (footprint 'Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder').
+Added J1 (footprint 'Custom_Footprint:JL308-25402G01').
+Changed REF** reference designator to J1.
+Changed J1 value from JL308-25402G01 to Powr Connector.
+Updated J1 symbol association from  to /559f492d-5294-471e-8326-fb7133f5bf8c.
+Updated J1 fields.
+Updated J1 sheetname to '/'.
+Updated J1 sheetfile to 'PowerSuply.kicad_sch'.
+Updated J1 footprint filters to 'Connector*:*_1x??_*'.
+Connected J1 pin 2 to VIN.
+Connected J1 pin 1 to GND.
+Changed REF** reference designator to C1.
+Added J2 (footprint 'Connector_PinHeader_2.54mm:PinHeader_2x05_P2.54mm_Vertical').
+Changed REF** reference designator to J2.
+Changed J2 value from PinHeader_2x05_P2.54mm_Vertical to 5V_output_connector.
+Updated J2 symbol association from  to /c220e258-e4aa-4d14-b990-43b1275aaae8.
+Updated J2 fields.
+Updated J2 sheetname to '/'.
+Updated J2 sheetfile to 'PowerSuply.kicad_sch'.
+Updated J2 footprint filters to 'Connector*:*_2x??_*'.
+Connected J2 pin 5 to 5V.
+Connected J2 pin 1 to 5V.
+Connected J2 pin 3 to 5V.
+Connected J2 pin 4 to 5V.
+Connected J2 pin 2 to 5V.
+Connected J2 pin 8 to GND.
+Connected J2 pin 6 to GND.
+Connected J2 pin 7 to GND.
+Connected J2 pin 10 to GND.
+Connected J2 pin 9 to GND.
+Changed C1 value from C_1206_3216Metric_Pad1.33x1.80mm_HandSolder to 8.2nF.
+Added J3 (footprint 'Connector_PinHeader_2.54mm:PinHeader_2x05_P2.54mm_Vertical').
+Changed REF** reference designator to J3.
+Changed J3 value from PinHeader_2x05_P2.54mm_Vertical to 3.3V_output_connector.
+Updated J3 symbol association from  to /7cca54ac-c308-4f55-8f4c-5ee20309bd95.
+Updated J3 fields.
+Updated J3 sheetname to '/'.
+Updated J3 sheetfile to 'PowerSuply.kicad_sch'.
+Updated J3 footprint filters to 'Connector*:*_2x??_*'.
+Connected J3 pin 6 to GND.
+Connected J3 pin 10 to GND.
+Connected J3 pin 7 to GND.
+Connected J3 pin 8 to GND.
+Connected J3 pin 3 to 3.3V.
+Connected J3 pin 1 to 3.3V.
+Connected J3 pin 2 to 3.3V.
+Connected J3 pin 5 to 3.3V.
+Connected J3 pin 4 to 3.3V.
+Connected J3 pin 9 to GND.
+Updated C1 symbol association from  to /18f749b7-35d7-4453-8a5c-9e20b981c6b7.
+Added L1 (footprint 'Custom_Footprint:IND-SMD_L7.1-W6.6').
+Changed REF** reference designator to L1.
+Changed L1 value from IND-SMD_L7.1-W6.6 to 8.2uH.
+Updated L1 symbol association from  to /7c2f6088-59c4-4e62-8986-da99bfd70cf5.
+Updated L1 fields.
+Updated L1 sheetname to '/'.
+Updated L1 sheetfile to 'PowerSuply.kicad_sch'.
+Updated L1 footprint filters to 'Choke_* *Coil* Inductor_* L_*'.
+Connected L1 pin 1 to Net-(D1-K).
+Connected L1 pin 2 to 5V.
+Updated C1 fields.
+Added R1 (footprint 'Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder').
+Changed REF** reference designator to R1.
+Changed R1 value from R_1206_3216Metric_Pad1.30x1.75mm_HandSolder to 26.1kOhm.
+Updated R1 symbol association from  to /4b7413c7-31ae-414e-bcfa-45a59742e33e.
+Updated R1 fields.
+Updated R1 sheetname to '/'.
+Updated R1 sheetfile to 'PowerSuply.kicad_sch'.
+Updated R1 footprint filters to 'R_*'.
+Connected R1 pin 1 to Net-(U1-COMP).
+Connected R1 pin 2 to Net-(C2-Pad1).
+Updated C1 sheetname to '/'.
+Added R2 (footprint 'Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder').
+Changed REF** reference designator to R2.
+Changed R2 value from R_1206_3216Metric_Pad1.30x1.75mm_HandSolder to 10.2kOhm.
+Updated R2 symbol association from  to /a1160270-8df5-48b1-81d8-7ff72561a63a.
+Updated R2 fields.
+Updated R2 sheetname to '/'.
+Updated R2 sheetfile to 'PowerSuply.kicad_sch'.
+Updated R2 footprint filters to 'R_*'.
+Add net VSENSE.
+Connected R2 pin 2 to VSENSE.
+Connected R2 pin 1 to 5V.
+Updated C1 sheetfile to 'PowerSuply.kicad_sch'.
+Added R3 (footprint 'Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder').
+Changed REF** reference designator to R3.
+Changed R3 value from R_1206_3216Metric_Pad1.30x1.75mm_HandSolder to 1.96kOhm.
+Updated R3 symbol association from  to /a2502e12-10fe-45ce-ac83-b088e23a33bc.
+Updated R3 fields.
+Updated R3 sheetname to '/'.
+Updated R3 sheetfile to 'PowerSuply.kicad_sch'.
+Updated R3 footprint filters to 'R_*'.
+Connected R3 pin 2 to GND.
+Updated D1 symbol association from  to /4a177b40-9054-49ce-9548-2929756b4538.
+Updated C1 footprint filters to 'C_*'.
+Added U1 (footprint 'Package_SO:SOIC-8_3.9x4.9mm_P1.27mm').
+Changed REF** reference designator to U1.
+Changed U1 value from SOIC-8_3.9x4.9mm_P1.27mm to ~.
+Updated U1 symbol association from  to /719ba344-4d7b-4558-8fb5-21717ec34ad7.
+Updated U1 fields.
+Updated U1 sheetname to '/'.
+Updated U1 sheetfile to 'PowerSuply.kicad_sch'.
+Add net unconnected-(U1-EN-Pad3).
+Connected U1 pin 3 to unconnected-(U1-EN-Pad3).
+Connected U1 pin 7 to GND.
+Connected U1 pin 5 to VSENSE.
+Connected U1 pin 4 to Net-(U1-SS).
+Connected U1 pin 8 to Net-(D1-K).
+Connected U1 pin 6 to Net-(U1-COMP).
+Connected U1 pin 1 to Net-(U1-BOOT).
+Connected U1 pin 2 to VIN.
+Add net Net-(U1-SS).
+Added U2 (footprint 'Package_TO_SOT_SMD:SOT-223-3_TabPin2').
+Changed REF** reference designator to U2.
+Changed U2 value from SOT-223-3_TabPin2 to AMS1117-3.3.
+Updated U2 symbol association from  to /2f0c4093-a888-4629-b9a2-00a4f3a88363.
+Updated U2 fields.
+Updated U2 sheetname to '/'.
+Updated U2 sheetfile to 'PowerSuply.kicad_sch'.
+Updated U2 footprint filters to 'SOT?223*TabPin2*'.
+Connected U2 pin 1 to GND.
+Connected U2 pin 2 to 3.3V.
+Connected U2 pin 3 to 5V.
+Connected U2 pin 2 to 3.3V.
+
+
+Connected R3 pin 1 to VSENSE.
+
+
+Info: Total warnings: 0, errors: 0.
